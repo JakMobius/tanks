@@ -19,7 +19,7 @@ build:
 
 deploy:
   stage: deploy
-  image: quay.io/buildah/stable@sha256:9da55bbb0562238e9ff5fde37afcd40a6d0c5b0d52fc151cd7422e85d1efbea3  # Buildah 1.46.1 (linux/amd64)
+  image: quay.io/containers/buildah:v1.46.1-immutable
   only:
     - main
   variables:
